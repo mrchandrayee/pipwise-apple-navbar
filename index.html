@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090d"><title>PipWise — Apple Style Navbar</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="demo-shell">
+  <header class="hero">
+    <p class="eyebrow">INTERFACE STUDY · 01</p>
+    <h1>Apple style</h1><h2>Navbar</h2>
+    <p class="hero-note">A quiet, glass-like navigation experience.</p>
+  </header>
+  <main class="stage">
+    <nav class="glass-nav" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="PipWise home"><span class="brand-mark"><i></i><i></i><i></i></span><span>PipWise</span></a>
+      <div class="nav-links">
+        <div class="nav-item"><button class="nav-trigger" data-menu="brokers">Brokers <span class="chevron">⌄</span></button><div class="dropdown" data-dropdown="brokers"><a href="#top-brokers">Top brokers <small>Compare trusted platforms</small></a><a href="#regulated">Regulated brokers <small>Explore licensed providers</small></a><a href="#new">New to trading <small>Start with the basics</small></a></div></div>
+        <div class="nav-item"><button class="nav-trigger" data-menu="reviews">Reviews <span class="chevron">⌄</span></button><div class="dropdown" data-dropdown="reviews"><a href="#latest-reviews">Latest reviews <small>Recently published</small></a><a href="#expert-reviews">Expert reviews <small>Our in-depth analysis</small></a><a href="#user-reviews">User reviews <small>Trader experiences</small></a></div></div>
+        <div class="nav-item"><button class="nav-trigger" data-menu="comparisons">Comparisons <span class="chevron">⌄</span></button><div class="dropdown" data-dropdown="comparisons"><a href="#compare-brokers">Broker comparisons <small>Side-by-side features</small></a><a href="#fees">Fees & spreads <small>Understand the costs</small></a><a href="#platforms">Trading platforms <small>Find your fit</small></a></div></div>
+        <div class="nav-item"><button class="nav-trigger" data-menu="about">About <span class="chevron">⌄</span></button><div class="dropdown" data-dropdown="about"><a href="#our-method">Our methodology <small>How we review</small></a><a href="#our-team">Our team <small>Meet the people behind PipWise</small></a><a href="#contact">Contact <small>Get in touch</small></a></div></div>
+      </div>
+      <div class="nav-actions">
+        <div class="search-wrap" id="searchWrap"><button class="icon-btn search-toggle" id="searchToggle" aria-label="Open search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.2 4.2"/></svg></button><form class="search-form" id="searchForm"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.2 4.2"/></svg><input id="searchInput" type="search" placeholder="Search brokers, reviews…" autocomplete="off"><kbd>ESC</kbd><button class="search-close" type="button" id="searchClose" aria-label="Close search">×</button></form></div>
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
+        <button class="login-btn" id="loginBtn">Log in</button>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </nav>
+    <section class="welcome" id="welcome"><div class="welcome-orb"></div><p class="welcome-kicker">PIPWISE · SMARTER TRADING CHOICES</p><h3>Find a broker<br><em>that fits you.</em></h3><p class="welcome-copy">Independent reviews, clear comparisons and practical insights to help you make more informed decisions.</p><div class="welcome-actions"><button class="primary-cta" data-menu="brokers">Explore brokers <span>↗</span></button><button class="secondary-cta" data-menu="reviews">Read our reviews</button></div></section>
+    <div class="search-results" id="searchResults" hidden></div>
+    <footer class="stage-footer"><span>Independent research. Clear decisions.</span><span>© 2026 PipWise</span></footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="loginModal"><div class="login-modal"><button class="modal-close" id="modalClose">×</button><span class="modal-brand"><span class="brand-mark"><i></i><i></i><i></i></span> PipWise</span><h3>Welcome back</h3><p>Log in to your PipWise account.</p><form id="loginForm"><label>Email address<input type="email" placeholder="you@example.com" required></label><label>Password<input type="password" placeholder="Your password" required></label><button class="primary-cta full" type="submit">Log in <span>→</span></button></form><small class="demo-note">Demo interface — authentication is not connected.</small></div></div>
+<div class="toast" id="toast"></div><script src="app.js"></script></body></html>
